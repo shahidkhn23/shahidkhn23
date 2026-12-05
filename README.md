@@ -15,4 +15,4 @@ What I've built ([portfolio repo](https://github.com/shahidkhn23/automation-ai-p
 
 Tools: Python · LLM APIs · tool calling · retrieval (BM25) · n8n · Zapier · Power Automate · Copilot Studio · Git & GitHub Actions
 
-I've also worked in hotels, retail and events, and as an IT support Werkstudent at OTH Amberg. That taught me that a tool only matters if real people can use it.
+I've also worked in IT support. That taught me that a tool only matters if real people can use it.
