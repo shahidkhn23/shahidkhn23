@@ -1,6 +1,6 @@
 ### Hi, I'm Shahid 👋
 
-I'm an Informatik student (AI specialisation) at TH Rosenheim, based in Munich. I build AI agents and automations. What I care about most is making them reliable, with guardrails in code, tests, and evaluations that show whether something really works.
+I'm an AI student at TH Rosenheim, based in Munich. I build AI agents and automations. What I care about most is making them reliable, with guardrails in code, tests, and evaluations that show whether something really works.
 
 I'm looking for a Werkstudent role in AI, automation or product. I speak German and English. [LinkedIn](https://www.linkedin.com/in/shahid-saleem-47287626b/)
 
