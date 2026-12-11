@@ -13,6 +13,26 @@ What I've built ([portfolio repo](https://github.com/shahidkhn23/automation-ai-p
 - [Procurement agents in Copilot Studio](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/09-copilot-studio-procurement-agents) and a [Power Automate approval flow](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/08-power-automate-purchase-approval): five agents for buyers (quotes, policy, purchase requests, onboarding, supplier risk) and a flow that sends purchases from 5,000 EUR to an approver
 - [Coding Assistant Evaluation](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/06-coding-assistant-eval): comparing AI coding assistants with hidden tests instead of gut feeling
 
-Tools: Python · LLM APIs · tool calling · retrieval (BM25) · n8n · Zapier · Power Automate · Copilot Studio · Git & GitHub Actions
+**AI & code**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge)
+![Tool calling](https://img.shields.io/badge/Tool_calling-0F766E?style=for-the-badge)
+![Retrieval BM25](https://img.shields.io/badge/Retrieval_(BM25)-1E40AF?style=for-the-badge)
+![Evals](https://img.shields.io/badge/Evals_&_guardrails-B45309?style=for-the-badge)
+
+**Automation**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-5B2D90?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+
+**Dev tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 I've also worked in IT support. That taught me that a tool only matters if real people can use it.
