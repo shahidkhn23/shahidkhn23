@@ -7,7 +7,7 @@ I'm looking for a Werkstudent role in AI, automation or product. I speak German 
 What I've built ([portfolio repo](https://github.com/shahidkhn23/automation-ai-portfolio))
 
 - [Student Rights Check](https://github.com/shahidkhn23/student-rights-check): an AI agent that checks students' contracts and answers questions about their rights in Germany. It only cites from 1,200 legal rules that I verified by hand
-- [Rentora Support Agent](https://github.com/shahidkhn23/rentora-support-agent): a bilingual support agent with tool calling, a privacy check inside the tool and 20 evals
+- [Rentora Support Agent](https://github.com/shahidkhn23/rentora-support-agent): a bilingual support agent with tool calling, a privacy check inside the tool and 20 evals (19/20 on a real model)
 - [n8n](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/01-n8n-review-intelligence) and [Zapier](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/02-zapier-event-lead-autopilot) workflows that sort customer reviews and turn event sign-ups into leads
 - [Contract Deadline Guard](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/07-n8n-contract-deadline-guard): an n8n flow that finds the notice period in a contract and sends a calendar reminder before the last day to cancel
 - [Procurement agents in Copilot Studio](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/09-copilot-studio-procurement-agents) and a [Power Automate approval flow](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/08-power-automate-purchase-approval): five agents for buyers (quotes, policy, purchase requests, onboarding, supplier risk) and a flow that sends purchases from 5,000 EUR to an approver
@@ -16,7 +16,6 @@ What I've built ([portfolio repo](https://github.com/shahidkhn23/automation-ai-p
 **AI & code**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge)
 ![Tool calling](https://img.shields.io/badge/Tool_calling-0F766E?style=for-the-badge)
 ![Retrieval BM25](https://img.shields.io/badge/Retrieval_(BM25)-1E40AF?style=for-the-badge)
