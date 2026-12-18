@@ -6,7 +6,7 @@ I'm looking for a Werkstudent role in AI, automation or product. I speak German 
 
 What I've built ([portfolio repo](https://github.com/shahidkhn23/automation-ai-portfolio))
 
-- [Student Rights Check](https://github.com/shahidkhn23/student-rights-check): an AI agent that checks students' contracts and answers questions about their rights in Germany. It only cites from 2,301 legal rules, each checked against the official law text
+- [Student Rights Check](https://github.com/shahidkhn23/student-rights-check): an AI agent that checks students' contracts and answers questions about their rights in Germany. It only cites from 2,374 legal rules, each checked against the official law text
 - [Rentora Support Agent](https://github.com/shahidkhn23/rentora-support-agent): a bilingual support agent with tool calling, a privacy check inside the tool and 20 evals (19/20 on a real model)
 - [n8n](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/01-n8n-review-intelligence) and [Zapier](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/02-zapier-event-lead-autopilot) workflows that sort customer reviews and turn event sign-ups into leads
 - [Contract Deadline Guard](https://github.com/shahidkhn23/automation-ai-portfolio/tree/main/07-n8n-contract-deadline-guard): an n8n flow that finds the notice period in a contract and sends a calendar reminder before the last day to cancel
